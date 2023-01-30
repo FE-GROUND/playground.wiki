@@ -1,0 +1,21 @@
+- 배포 파이프라인 구축 (Jenkins ... )
+- Github Action script (auto create release note, auto labeler ...)
+- Next Auth (1. 동작원리, 2. 실무작성)
+- kakao map sdk (together)
+- fire store
+- 프로젝트 구성 
+  - 웹 팩 설정(next config ...)
+  - 패키지 설정
+  - 페이지 레이아웃 내리는 법 (아주 특이함)
+- 필수 구성
+  - React Query 관리 방식. 아주 유능한 개발자가 알려준게 있는데 난 이걸 기여함
+  - Recoil (진리 기여 + 상규 원진 매우 스터디)
+    - atomFamily 사용 고려해보자
+  - Jest (msw 사용해보기)
+  - Cypress
+    - 원진 차후 기여
+- Headless 컴포넌트를 지향하며 개발하기 (Atom 레벨)
+- 슬랙 람다(서버리스)를 통해 기능 구현
+  - 빌드 완료 슬랙
+  - 피알 등록 및 코멘트 슬랙
+  - 빌드 가능 슬랙 (only local)
