@@ -1,1 +1,1 @@
-Welcome to the playground wiki!
+`2023. 01. 30` 킥 오프 미팅 (오프라인)
